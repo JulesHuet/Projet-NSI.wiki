@@ -2,3 +2,8 @@ Welcome to the Projet-NSI wiki!
 
 Jour 1 (vendredi 16 janvier)
 - Tout se passe très mal, Mélina n'as pas l'accès au dossier de travail et Marie a crée une copie de la copie de Jules. Pierre se sent très bien et optimiste par rapport à ce projet. Que dieu nous sauve
+
+
+
+Jour 2 (vendredi 23 janvier)
+- C'est les élections du CVL. On s'est vite rendu compte que le seul candidat potable n'était qui d'autre que Clément. Nous avons un début de projet, assez prometteur, avec déjà la fonctionnalité de touches liées au mouvement des escargots. Problème: les escargots bougent tous en même temps. C'est une belle métaphore pour le travail de groupe, chacun d'entre nous doit faire de son mieux et faire avancer le groupe en collectivité. Mais on n'est pas là pour faire des allégories, mais pour avoir une bonne note et augmenter notre moyenne en NSI.
