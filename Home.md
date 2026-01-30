@@ -7,3 +7,8 @@ Jour 1 (vendredi 16 janvier)
 
 Jour 2 (vendredi 23 janvier)
 - C'est les élections du CVL. On s'est vite rendu compte que le seul candidat potable n'était qui d'autre que Clément. Nous avons un début de projet, assez prometteur, avec déjà la fonctionnalité de touches liées au mouvement des escargots. Problème: les escargots bougent tous en même temps. C'est une belle métaphore pour le travail de groupe, chacun d'entre nous doit faire de son mieux et faire avancer le groupe en collectivité. Mais on n'est pas là pour faire des allégories, mais pour avoir une bonne note et augmenter notre moyenne en NSI.
+
+Jour 2.5 (jeudi 23 janvier)
+https://youtu.be/FPeBr_679SI
+![4261e6dfb190be9648e255eb8a3fd7fc](https://github.com/user-attachments/assets/8d07e2e6-17e7-426a-8661-e8bd6c8ea8b1)
+- Il fait nuit et j'ai peur. https://youtu.be/o9A-w11--8o
