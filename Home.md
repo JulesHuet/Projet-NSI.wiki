@@ -12,3 +12,6 @@ Jour 2.5 (jeudi 23 janvier)
 https://youtu.be/FPeBr_679SI
 ![4261e6dfb190be9648e255eb8a3fd7fc](https://github.com/user-attachments/assets/8d07e2e6-17e7-426a-8661-e8bd6c8ea8b1)
 - Il fait nuit et j'ai peur. https://youtu.be/o9A-w11--8o
+![giphy-downsized](https://github.com/user-attachments/assets/acc92fa1-49a1-4dc0-ab7e-60daee3366cd)
+![ex-machina-dance-3](https://github.com/user-attachments/assets/4054af31-1a85-4cce-a43d-97bd9bf800b7)
+![giphy-downsized (1)](https://github.com/user-attachments/assets/ec8f9d16-3748-488e-b82a-7c2eef2690f9)
