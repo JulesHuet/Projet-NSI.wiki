@@ -21,5 +21,6 @@ Jour 2.5 (jeudi 23 janvier)
 
 Jour 3 (vendredi 24 janvier)
 - On a fait mieux que l'autre équipe.
+
 Jour 3.1 (mercredi 4 février)
 - J'ai raté le bac blanc d'NSI.
