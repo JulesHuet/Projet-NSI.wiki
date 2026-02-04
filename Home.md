@@ -18,3 +18,8 @@ Jour 2.5 (jeudi 23 janvier)
 - S'il vous plaît
 ![giphy-downsized (1)](https://github.com/user-attachments/assets/ec8f9d16-3748-488e-b82a-7c2eef2690f9)
 - Je crois que je vais pas pouvoir tenir
+
+Jour 3 (vendredi 24 janvier)
+- On a fait mieux que l'autre équipe.
+Jour 3.1 (mercredi 4 février)
+- J'ai raté le bac blanc d'NSI.
