@@ -25,3 +25,6 @@ Jour 3 (vendredi 24 janvier)
 
 Jour 3.1 (mercredi 4 février)
 - J'ai raté le bac blanc d'NSI.
+
+Jour 4 (vendredi 6 février)
+- Mr. Joulaud approuve de notre projet (qui marche comparé à d'autres)
