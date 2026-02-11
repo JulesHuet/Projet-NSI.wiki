@@ -28,3 +28,6 @@ Jour 3.1 (mercredi 4 février)
 
 Jour 4 (vendredi 6 février)
 - Mr. Joulaud approuve de notre projet (qui marche comparé à d'autres)
+
+Jour 4.1 (mercredi 11 février)(Marie G)
+- Le projet est enfin terminé !!!!! 
