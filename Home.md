@@ -31,3 +31,6 @@ Jour 4 (vendredi 6 février)
 
 Jour 4.1 (mercredi 11 février)(Marie G)
 - Le projet est enfin terminé !!!!! 
+
+Jour 5 (vendredi 20 février)
+- J'suis arrivé en retard je crois
